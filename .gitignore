@@ -1,0 +1,25 @@
+# Installed design skill files
+frontend/.agents/skills/
+
+# Runtime design tool files
+frontend/.impeccable/live/
+
+# Python virtual environments
+.venv/
+
+# Local design tools
+.github/
+.impeccable/
+
+# Local backup files
+*.backup
+*.backup2
+*.bak
+
+# Local backup files
+*.backup
+*.backup2
+*.bak
+
+# Ignore all backup files
+*.backup*
